@@ -1,0 +1,26 @@
+{
+  "name": "project-task-management",
+  "version": "1.0.0",
+  "description": "A project task management application built with Node.js, Express, and MongoDB.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "build": "echo \"No build step required for this project\""
+  },
+  "author": "Suraj Kumar",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "chalk": "^5.6.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.6.2",
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.14",
+    "zod": "^4.4.3"
+  }
+}
