@@ -3,7 +3,7 @@ import z from 'zod';
 
 export const addMemberSchema = z.object({
     body: z.object({
-        memberId: z.string().length(24, 'Invalid user ID'),
+        email: z.string().email('Invalid email address'),
         projectId: z.string().length(24, 'Invalid project ID'),
     })
 });

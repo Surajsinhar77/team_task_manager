@@ -31,7 +31,7 @@ class ProjectService {
         if (!project) {
             throw new ApiError(404, 'Project not found');
         }
-        await project.remove();
+        await Project.findByIdAndDelete(projectId);
     }
 
 

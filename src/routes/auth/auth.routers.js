@@ -17,6 +17,6 @@ router.post("/login",
     login
 )
 
-router.post("/refresh-token", refreshToken)
+router.post("/refresh", refreshToken)
 
 export default router;

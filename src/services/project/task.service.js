@@ -53,7 +53,7 @@ class TaskService {
             throw new ApiError(403, 'You are not allowed to delete tasks in this project');
         }
 
-        await task.remove();
+        await Task.findByIdAndDelete(taskId);
     }
 
     getProjectTasks = async (user, projectId) => {

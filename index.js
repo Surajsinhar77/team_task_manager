@@ -15,7 +15,8 @@ app.use(express.json());
 
 const allowedOrigins= [
   process.env.FRONTEND_LIVE_URL,
-  "http://localhost:5173", // Local development
+  "http://localhost:5173",
+  "http://localhost:3001" // Local development
 ].filter((Boolean));
 
 // To enable Cross-Origin Resource Sharing

@@ -6,8 +6,9 @@ import ApiError from '../../utils/apiError.js';
 
 export const addMember = AsyncHandler(async (req, res) => {
     const { projectId } = req.params;
-    const { memberId } = req.body;
-    const project = await MemberService.addMember(projectId, memberId);
+    const { email } = req.body;
+    console.log('Adding member with email:', email, 'to project:', projectId);
+    const project = await MemberService.addMember(projectId, email);
     res.status(200).json(new ApiResponse(200, project, 'Member added successfully'));
 });
 

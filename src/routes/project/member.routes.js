@@ -17,7 +17,7 @@ const router = Router();
 router.use(protect);
 
 router.post(
-    '/:projectId/members', 
+    '/add-member/:projectId/members', 
     Validate(addMemberSchema), 
     projectUserAuthorizeHelper,
     ProjectAuthorize([ROLES.ADMIN]), 
@@ -25,7 +25,7 @@ router.post(
 );
 
 router.delete(
-    '/:projectId/members', 
+    '/remove-member/:projectId/members', 
     Validate(removeMemberSchema), 
     projectUserAuthorizeHelper,
     ProjectAuthorize([ROLES.ADMIN]), 

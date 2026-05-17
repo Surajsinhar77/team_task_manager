@@ -31,7 +31,7 @@ router.post(
 
 
 router.delete(
-    '/:projectId/tasks', 
+    '/:taskId/tasks', 
     Validate(deleteTaskSchema),
     projectUserAuthorizeHelper,
     ProjectAuthorize([ROLES.ADMIN]), 
@@ -42,7 +42,7 @@ router.get(
     '/:projectId/tasks', 
     Validate(getProjectTasksSchema),
     projectUserAuthorizeHelper,
-    ProjectAuthorize([ROLES.ADMIN, ROLES.MEMBER]), 
+    ProjectAuthorize([ROLES.ADMIN, ROLES.USER]), 
     getProjectTasks
 );
 
@@ -51,7 +51,7 @@ router.put(
     '/:taskId/tasks/status', 
     Validate(updateTaskStatusSchema),
     projectUserAuthorizeHelper,
-    ProjectAuthorize([ROLES.ADMIN, ROLES.MEMBER]), 
+    ProjectAuthorize([ROLES.ADMIN, ROLES.USER]), 
     updateTaskStatus
 );
 

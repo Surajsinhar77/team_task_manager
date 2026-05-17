@@ -20,6 +20,9 @@ export const addTaskSchema = z.object({
 export const deleteTaskSchema = z.object({
     params: z.object({
         taskId: z.string().length(24, 'Task ID is required')
+    }),
+    body: z.object({
+        projectId: z.string().length(24, 'Project ID is required')
     })
 });
 
